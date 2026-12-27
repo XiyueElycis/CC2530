@@ -1,0 +1,36 @@
+# Build artifacts & toolchains
+.build/
+Debug/
+Release/
+settings/
+*.dep
+*.ewt
+*.pbd
+*.d51
+*.r51
+*.a51
+*.o
+*.obj
+*.hex
+*.bin
+*.elf
+*.map
+
+# Logs & evidence captures (source-only repository)
+docs/evidence/
+*.log
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
